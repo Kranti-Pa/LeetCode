@@ -10,6 +10,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Kranti-Pa/LeetCode/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Kranti-Pa/LeetCode/tree/master/0300-longest-increasing-subsequence) |
@@ -21,6 +22,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kranti-Pa/LeetCode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Kranti-Pa/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kranti-Pa/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -47,6 +49,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Kranti-Pa/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kranti-Pa/LeetCode/tree/master/0349-intersection-of-two-arrays) |
