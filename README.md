@@ -21,6 +21,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kranti-Pa/LeetCode/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Kranti-Pa/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kranti-Pa/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
@@ -45,6 +46,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Kranti-Pa/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kranti-Pa/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Bit Manipulation
@@ -79,6 +81,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Kranti-Pa/LeetCode/tree/master/0242-valid-anagram) |
 | [1143-longest-common-subsequence](https://github.com/Kranti-Pa/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
 |  |
