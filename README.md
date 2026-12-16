@@ -10,6 +10,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
@@ -26,6 +27,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kranti-Pa/LeetCode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Kranti-Pa/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
@@ -58,6 +60,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Kranti-Pa/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
@@ -108,6 +111,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Kranti-Pa/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kranti-Pa/LeetCode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Quicksort
@@ -118,4 +122,12 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
