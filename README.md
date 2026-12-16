@@ -8,6 +8,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | ------- |
 | [0001-two-sum](https://github.com/Kranti-Pa/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/Kranti-Pa/LeetCode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
@@ -72,6 +73,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Kranti-Pa/LeetCode/tree/master/0053-maximum-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/Kranti-Pa/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Kranti-Pa/LeetCode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0518-coin-change-ii) |
@@ -125,6 +127,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Kranti-Pa/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
