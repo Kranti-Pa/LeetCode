@@ -25,6 +25,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | [0518-coin-change-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Kranti-Pa/LeetCode/tree/master/1207-unique-number-of-occurrences) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Kranti-Pa/LeetCode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kranti-Pa/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kranti-Pa/LeetCode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
