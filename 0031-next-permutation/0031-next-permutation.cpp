@@ -1,0 +1,28 @@
+class Solution {
+public:
+//T.C=O(3N)  No extra space used as we're modifying the original arr, :. S.C=O(1)
+    void nextPermutation(vector<int>& nums) {
+        int n=nums.size();
+        int idx=-1;//Breakpoint
+        for(int i=n-2;i>=0;i--){
+            if(nums[i]<nums[i+1]){
+                idx=i;
+                break;
+            }
+        }
+        //If there was no dip for e.g: {5,4,3,2,1},we just need to return starting permutation
+        if(idx==-1){
+            reverse(nums.begin(),nums.end());
+            return;
+        }
+        //If breakpoint existed, we need to find the closest greater el from subsequent part & swap it with the breakpoint 
+        for(int i=n-1;i>idx;i--){
+            if(nums[i]>nums[idx]){
+                swap(nums[i],nums[idx]);
+                break;
+            }
+        }
+        //We reverse the subsequent part to get immediate next permutation rather than the farther one
+        reverse(nums.begin()+idx+1,nums.end());
+    }
+};
