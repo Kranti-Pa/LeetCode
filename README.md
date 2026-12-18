@@ -8,6 +8,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | ------- |
 | [0001-two-sum](https://github.com/Kranti-Pa/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Kranti-Pa/LeetCode/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/Kranti-Pa/LeetCode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -42,6 +43,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Kranti-Pa/LeetCode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0189-rotate-array) |
