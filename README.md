@@ -13,6 +13,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kranti-Pa/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/Kranti-Pa/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
@@ -32,6 +33,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kranti-Pa/LeetCode/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/Kranti-Pa/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Kranti-Pa/LeetCode/tree/master/0242-valid-anagram) |
@@ -144,4 +146,8 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kranti-Pa/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Kranti-Pa/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
