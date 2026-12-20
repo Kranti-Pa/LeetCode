@@ -1,14 +1,14 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-        //Optimal Three Pointer Approach 
+        //Optimal Two Pointer Approach -- T.C=O(n^2+nlogn)  S.C=O(1) here ans vector is used to return result, so its not the extra space;
         int n=nums.size();
-        sort(nums.begin(),nums.end());
+        sort(nums.begin(),nums.end());//O(nlogn)
         vector<vector<int>> ans;
-        for(int i=0;i<n;i++){
+        for(int i=0;i<n;i++){//O(N)
             if(i>0 && nums[i]==nums[i-1]) continue;
             int j=i+1,k=n-1;
-            while(j<k){
+            while(j<k){ //O(N) approx
                 int sum=nums[i]+nums[j]+nums[k];
                 if(sum<0){
                     j++;
@@ -26,7 +26,14 @@ public:
             }
         }
         return ans;
-        //HashSet Approach ----- T.C=O(N^2)  S.C=O(N)
+//HashSet Approach ----- T.C=O(n^2.logn)  S.C=O(N)
+        /*
+- Outer loop: O(n)
+- Inner loop: O(n)
+- hashSet.find() and hashSet.insert(): O(log n) because you're using set, not unordered_set.
+- sort(temp.begin(), temp.end()): O(1), since every triplet contains exactly 3 elements.
+- st.insert(temp): O(log K), where K is the number of unique triplets found.
+        */
         // int n=nums.size();
         // set<vector<int>> st;
         // for(int i=0;i<n;i++){
