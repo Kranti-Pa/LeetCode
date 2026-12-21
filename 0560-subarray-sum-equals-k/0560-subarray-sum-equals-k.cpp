@@ -5,7 +5,7 @@ public:
         //Better Approach T.C = O(N^2)
         //Optimal Approach T.C=O(N) but in worst case O(N^2)  S.C=O(N)
         int n=nums.size();
-        int sum=0,count=0,preSum=0;
+        int count=0,preSum=0;
 
         unordered_map<int,int> mpp;
         mpp[0]=1;
