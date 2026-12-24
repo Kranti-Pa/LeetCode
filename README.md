@@ -191,6 +191,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kranti-Pa/LeetCode/tree/master/0002-add-two-numbers) |
+| [0328-odd-even-linked-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0328-odd-even-linked-list) |
 ## Recursion
 |  |
 | ------- |
