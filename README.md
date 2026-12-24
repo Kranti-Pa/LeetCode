@@ -71,6 +71,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Kranti-Pa/LeetCode/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Kranti-Pa/LeetCode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Kranti-Pa/LeetCode/tree/master/0268-missing-number) |
@@ -186,4 +187,12 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Kranti-Pa/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Kranti-Pa/LeetCode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Kranti-Pa/LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
