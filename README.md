@@ -59,6 +59,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | ------- |
 | [0015-3sum](https://github.com/Kranti-Pa/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Kranti-Pa/LeetCode/tree/master/0018-4sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/Kranti-Pa/LeetCode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
@@ -191,6 +192,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kranti-Pa/LeetCode/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0328-odd-even-linked-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0328-odd-even-linked-list) |
 ## Recursion
 |  |
