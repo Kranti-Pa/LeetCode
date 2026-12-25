@@ -20,32 +20,51 @@ public:
         return cnt;
     }
     ListNode* removeNthFromEnd(ListNode* head, int n) {
-    int len = lenOfLL(head);
-    int k = len - n;
-
-    if(k == 0) {
-        ListNode* x = head;
-        head = head->next;
-        delete x;
-        return head;
+//Optimal Approach - (TortoiseHare Method) -- Time=O(N) and Space=O(1)
+    ListNode* dummyNode=new ListNode(-1,head);
+    ListNode* fast=dummyNode,*slow=dummyNode;
+    //Move fast pointer n+1 steps ahead
+    for(int i=0;i<=n;i++)
+       fast=fast->next;
+    while(fast!=NULL){
+        fast=fast->next;
+        slow=slow->next;
     }
+    ListNode* x=slow->next;
+    slow->next=slow->next->next;
+    delete(x);
+    ListNode* newHead=dummyNode->next;
+    delete(dummyNode);
+    return newHead;
+//Brute-Force Approach -- 
+        //T.C.: O(2N) — one traversal to calculate length, another to delete.
+        // S.C.: O(1).
+    // int len = lenOfLL(head);
+    // int k = len - n;
 
-    ListNode* temp = head;
-    int cnt = 0;
+    // if(k == 0) {
+    //     ListNode* x = head;
+    //     head = head->next;
+    //     delete x;
+    //     return head;
+    // }
 
-    while(temp != NULL) {
-        cnt++;
+    // ListNode* temp = head;
+    // int cnt = 0;
 
-        if(cnt == k)
-            break;
+    // while(temp != NULL) {
+    //     cnt++;
 
-        temp = temp->next;
-    }
+    //     if(cnt == k)
+    //         break;
 
-    ListNode* x = temp->next;
-    temp->next = temp->next->next;
-    delete x;
+    //     temp = temp->next;
+    // }
 
-    return head;
+    // ListNode* x = temp->next;
+    // temp->next = temp->next->next;
+    // delete x;
+
+    // return head;
 }
 };
