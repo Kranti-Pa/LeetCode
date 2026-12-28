@@ -9,7 +9,7 @@
 class Solution {
 public:
     ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        //Optimal Approach
+        //Optimal Approach -- T.C=O(N1+N2) S.C=O(1)
         if(headA==NULL || headB==NULL) return NULL;
         ListNode* t1=headA,*t2=headB;
         while(t1!=t2){
