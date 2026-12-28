@@ -23,6 +23,8 @@ public:
         //Tortoise Hare Method -- T.C=O(N/2) S.C=O(1)
         if(head==NULL || head->next==NULL) return NULL;
         ListNode* slow=head,*fast=head,*prev=NULL;
+        //We can just skip first step of slow instead of using prev;
+        //slow=head; fast=fast->next->next; & then run the while loop
         while(fast!=NULL && fast->next!=NULL){
             prev=slow;
             slow=slow->next;
