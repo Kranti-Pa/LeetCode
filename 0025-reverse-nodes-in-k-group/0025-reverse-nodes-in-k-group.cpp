@@ -30,6 +30,10 @@ public:
         return temp;
     }
     ListNode* reverseKGroup(ListNode* head, int k) {
+        /*
+        getKthNode=O(K)
+        reverseLL=O(K)  So, in total T.C=O(2N)  S.C=O(1)
+        */
         ListNode* temp=head,*prevLast=NULL;
         while(temp!=NULL){
             ListNode* kthNode=getKthNode(temp,k);
