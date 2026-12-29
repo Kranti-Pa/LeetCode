@@ -11,6 +11,7 @@
 class Solution {
 public:
     ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
+        //T.C=O(N1+N2)  S.C=O(1)
         ListNode* dummyHead=new ListNode(-1);
         ListNode* t1=list1,*t2=list2;
         ListNode* temp=dummyHead;
