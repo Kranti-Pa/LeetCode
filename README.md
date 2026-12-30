@@ -71,6 +71,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | [0088-merge-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Kranti-Pa/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Kranti-Pa/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0234-palindrome-linked-list) |
@@ -101,6 +102,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | [0056-merge-intervals](https://github.com/Kranti-Pa/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Kranti-Pa/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kranti-Pa/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kranti-Pa/LeetCode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0229-majority-element-ii) |
@@ -175,6 +177,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Kranti-Pa/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/Kranti-Pa/LeetCode/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Kranti-Pa/LeetCode/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -211,6 +214,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Kranti-Pa/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Kranti-Pa/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Kranti-Pa/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Kranti-Pa/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0206-reverse-linked-list) |
@@ -244,6 +248,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Kranti-Pa/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
