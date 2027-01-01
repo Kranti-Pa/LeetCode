@@ -238,6 +238,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Kranti-Pa/LeetCode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Kranti-Pa/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [1472-design-browser-history](https://github.com/Kranti-Pa/LeetCode/tree/master/1472-design-browser-history) |
 ## Floyd's Cycle Finding Algorithm
@@ -261,6 +262,7 @@ A collection of Leetcode problems solved by me, with solutions implemented in C+
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Kranti-Pa/LeetCode/tree/master/0155-min-stack) |
 | [1472-design-browser-history](https://github.com/Kranti-Pa/LeetCode/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
