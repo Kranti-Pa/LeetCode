@@ -1,6 +1,7 @@
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
+        //T.C=O(N1+N2)  S.C=O(N1) for ans vector & O(N2) for stack
         stack<int> st;
         unordered_map<int,int> mpp;
         for(int i=nums2.size()-1;i>=0;i--){
